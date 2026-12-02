@@ -39,12 +39,14 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
-        python-version: ['3.8', '3.9', '3.10', '3.11', '3.12']
-        exclude:
-          # Reduce matrix size for faster CI
-          - os: macos-latest
+        python-version: ['3.10', '3.11', '3.12']
+        include:
+          # ubuntu-latest (26.04) ships no Python 3.8 or 3.9 build, so the two
+          # oldest supported versions run on the last image that has them.
+          # macOS skips them to keep the matrix small.
+          - os: ubuntu-24.04
             python-version: '3.8'
-          - os: macos-latest
+          - os: ubuntu-24.04
             python-version: '3.9'
     
     steps:
