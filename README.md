@@ -578,3 +578,7 @@ Apache License 2.0 - see [LICENSE](LICENSE) for details
 
 - Issues: https://github.com/madfam-io/geom-core/issues
 - Documentation: https://github.com/madfam-io/geom-core#readme
+
+## Capability inventory
+
+[Capability inventory](docs/capability-inventory.json) lists source-reviewed user tasks, entry points and supporting implementation. Coverage is partial.

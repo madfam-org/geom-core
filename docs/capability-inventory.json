@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "product": "geom-core",
+  "service": "geom-core",
+  "owner": "geom-core",
+  "coverage": "partial",
+  "source_revision": "fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a",
+  "observed_at": "2026-12-09T13:11:11+00:00",
+  "capabilities": [
+    {
+      "id": "create-solids",
+      "label": "Crear sólidos paramétricos",
+      "job": "Construir una caja, una esfera, un cilindro, un cono o un toro a partir de dimensiones.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "GeomCoreSDK.makeBox",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "combine-solids",
+      "label": "Combinar sólidos",
+      "job": "Unir, restar o intersectar sólidos existentes para obtener una nueva forma.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "GeomCoreSDK.booleanUnion",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "shape-sections",
+      "label": "Construir una forma a partir de secciones",
+      "job": "Extruir, revolucionar o barrer perfiles y enlazar secciones mediante loft.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "GeomCoreSDK.loft",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "measure-shape",
+      "label": "Medir un sólido",
+      "job": "Consultar el volumen, el área de superficie y las propiedades de una geometría.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "GeomCoreSDK.getProperties",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "tessellate",
+      "label": "Generar una malla de visualización",
+      "job": "Teselar la forma para utilizar su representación triangular.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "GeomCoreSDK.tessellate",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+        }
+      ],
+      "offers": []
+    }
+  ]
+}
