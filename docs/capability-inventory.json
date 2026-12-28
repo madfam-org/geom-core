@@ -4,16 +4,16 @@
   "service": "geom-core",
   "owner": "geom-core",
   "coverage": "partial",
-  "source_revision": "fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a",
-  "observed_at": "2026-12-09T13:11:11+00:00",
+  "source_revision": "f7f21940074e39eba178b64783d12ee1dde0a7c1",
+  "observed_at": "2026-12-28T08:27:04+00:00",
   "capabilities": [
     {
       "id": "create-solids",
       "label": "Crear sólidos paramétricos",
-      "job": "Construir una caja, una esfera, un cilindro, un cono o un toro a partir de dimensiones.",
+      "job": "Solicitar una caja, una esfera, un cilindro, un cono o un toro al motor CAD experimental. Sin OCCT, la versión WASM estándar devuelve OCCT_UNAVAILABLE.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L633-L691",
       "surfaces": [
         {
           "kind": "sdk",
@@ -21,7 +21,8 @@
           "action": "read",
           "access": "local_sdk",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L633-L691",
+          "setup": "Interfaz CAD experimental de TypeScript. Requiere un motor compatible. La compilación WASM estándar sin OCCT no crea sólidos."
         }
       ],
       "offers": []
@@ -29,10 +30,10 @@
     {
       "id": "combine-solids",
       "label": "Combinar sólidos",
-      "job": "Unir, restar o intersectar sólidos existentes para obtener una nueva forma.",
+      "job": "Solicitar la unión, la resta o la intersección de sólidos a un motor CAD compatible. La versión WASM estándar sin OCCT no ejecuta estas operaciones.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L697-L731",
       "surfaces": [
         {
           "kind": "sdk",
@@ -40,7 +41,8 @@
           "action": "read",
           "access": "local_sdk",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L697-L731",
+          "setup": "Interfaz CAD experimental de TypeScript. Requiere un motor compatible. La compilación WASM estándar sin OCCT no crea sólidos."
         }
       ],
       "offers": []
@@ -48,10 +50,10 @@
     {
       "id": "shape-sections",
       "label": "Construir una forma a partir de secciones",
-      "job": "Extruir, revolucionar o barrer perfiles y enlazar secciones mediante loft.",
+      "job": "Solicitar extrusión, revolución, barrido o unión de secciones mediante loft. Estas operaciones experimentales requieren un motor CAD compatible.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L737-L783",
       "surfaces": [
         {
           "kind": "sdk",
@@ -59,7 +61,8 @@
           "action": "read",
           "access": "local_sdk",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L737-L783",
+          "setup": "Interfaz CAD experimental de TypeScript. Requiere un motor compatible. La compilación WASM estándar sin OCCT no crea sólidos."
         }
       ],
       "offers": []
@@ -67,10 +70,10 @@
     {
       "id": "measure-shape",
       "label": "Medir un sólido",
-      "job": "Consultar el volumen, el área de superficie y las propiedades de una geometría.",
+      "job": "Consultar las propiedades de una forma que ya existe en el motor CAD compatible. Esta interfaz experimental requiere un identificador de forma válido.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L869-L873",
       "surfaces": [
         {
           "kind": "sdk",
@@ -78,7 +81,8 @@
           "action": "read",
           "access": "local_sdk",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L869-L873",
+          "setup": "Interfaz CAD experimental de TypeScript. Requiere un motor compatible. La compilación WASM estándar sin OCCT no crea sólidos."
         }
       ],
       "offers": []
@@ -86,10 +90,10 @@
     {
       "id": "tessellate",
       "label": "Generar una malla de visualización",
-      "job": "Teselar la forma para utilizar su representación triangular.",
+      "job": "Solicitar los triángulos de una forma que ya existe en el motor CAD local. Esta interfaz experimental requiere un identificador de forma válido.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L859-L867",
       "surfaces": [
         {
           "kind": "sdk",
@@ -97,7 +101,68 @@
           "action": "read",
           "access": "local_sdk",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/geom-core/blob/fc8b8593184cce42ec0bad38bc8275b6a0bfcc5a/src/typescript/sdk/GeomCoreSDK.ts"
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/src/typescript/sdk/GeomCoreSDK.ts#L859-L867",
+          "setup": "Interfaz CAD experimental de TypeScript. Requiere un motor compatible. La compilación WASM estándar sin OCCT no crea sólidos."
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "mesh-integrity",
+      "label": "Revisar la integridad de una malla",
+      "job": "Comprobar si la malla está cerrada e identificar bordes abiertos o no válidos. La tolerancia depende de la escala.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/bindings/python/PyBindEntry.cpp#L153-L159",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "Analyzer.assess_integrity",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/bindings/python/PyBindEntry.cpp#L153-L159",
+          "setup": "Cargar una malla en el analizador nativo de Python. Se puede indicar la escala de referencia."
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "mesh-printability",
+      "label": "Evaluar voladizos y paredes delgadas",
+      "job": "Medir el área de voladizo y contar vértices en paredes delgadas según el ángulo crítico y el espesor mínimo. El informe orienta la revisión y no certifica la fabricación.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/bindings/python/PyBindEntry.cpp#L166-L171",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "Analyzer.get_printability_report",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/bindings/python/PyBindEntry.cpp#L166-L171",
+          "setup": "Cargar una malla en el analizador nativo de Python. Ejecutar build_spatial_index antes de evaluar espesores."
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "mesh-orientation",
+      "label": "Comparar orientaciones de impresión",
+      "job": "Probar distintas orientaciones de la malla y comparar el área de voladizo inicial con la mejor encontrada en la muestra.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/bindings/python/PyBindEntry.cpp#L174-L177",
+      "surfaces": [
+        {
+          "kind": "sdk",
+          "entry": "Analyzer.auto_orient",
+          "action": "read",
+          "access": "local_sdk",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/geom-core/blob/f7f21940074e39eba178b64783d12ee1dde0a7c1/bindings/python/PyBindEntry.cpp#L174-L177",
+          "setup": "Cargar una malla en el analizador nativo de Python y elegir la resolución de muestreo y el ángulo crítico."
         }
       ],
       "offers": []
